@@ -39,6 +39,7 @@
     book2:    "https://note.com/koino_ayatori/n/nb4c7a599150c", // 2冊目『すれ違いを絆に変える』
     guide:    "https://note.com/koino_ayatori/n/n040db025b3a8", // DM「気になる」返しの相談案内note（?to=guide&utm_source=instagram_dm）
     app:      "https://ayatori-app--ayatori-da263.asia-east1.hosted.app/?s=sd", // 診断ページ→AI恋愛相談アプリ（アプリ側で「診断ページ」として集計）
+    line:     "https://lin.ee/6eTtNho", // 公式LINE友だち追加（診断→LINE→相談アプリ。LINEに登録しないと止まった相談の通知が届かないため）
     instagram:"https://www.instagram.com/koino_ayatori/"        // TikTokのプロフィール用（?to=instagram&utm_source=tiktok）
   };
   var q = null;
@@ -51,7 +52,7 @@
   var dest = (to && DEST[to]) ? DEST[to] : NOTE_URL;
   var destName = (to && DEST[to]) ? to : "shelf";
   try { document.getElementById("go").href = dest; } catch(e){}
-  try { if (to === "instagram") document.getElementById("msg").textContent = "Instagramへ移動します"; else document.getElementById("msg").textContent = (to === "app" ? "相談ページへ移動します" : "noteへ移動します"); } catch(e){}
+  try { if (to === "instagram") document.getElementById("msg").textContent = "Instagramへ移動します"; else document.getElementById("msg").textContent = ((to === "app" || to === "line") ? "相談ページへ移動します" : "noteへ移動します"); } catch(e){}
   var done = false;
   function go(){
     if (done) return;
