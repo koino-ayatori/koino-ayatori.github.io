@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="彼の返信で眠れない、追いLINEしてしまう女性へ。12問・約2分の無料「彼中心度診断」で、今の恋のバランスとタイプがわかります。" />
+    <meta name="description" content="彼の返信で眠れない、追いLINEしてしまう女性へ。12問・約2分の無料「振り回され度チェック」で、今の恋のバランスとタイプがわかります。" />
     <link rel="icon" href="data:," />
-    <title>彼中心度診断｜恋のあやとり</title>
+    <title>振り回され度チェック｜恋のあやとり</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -368,7 +368,7 @@
       <!-- Intro -->
       <section id="screen-intro" class="screen intro-screen active" aria-labelledby="intro-title">
         <p class="intro-lead">彼の返信で眠れない女性へ</p>
-        <h1 class="intro-title" id="intro-title"><span class="free">無料</span>彼中心度診断</h1>
+        <h1 class="intro-title" id="intro-title"><span class="free">無料</span>振り回され度チェック</h1>
         <div class="meta-row" aria-label="診断の概要">
           <span>12問・約2分</span>
         </div>
@@ -402,7 +402,7 @@
             <circle class="fill" id="score-fill" cx="105" cy="105" r="92" />
           </svg>
           <div class="score-center">
-            <span class="label">彼中心度</span>
+            <span class="label">振り回され度</span>
             <span class="pct"><span id="score-pct">0</span><small>%</small></span>
           </div>
         </div>
@@ -473,7 +473,7 @@
         }
         window.dataLayer.push(entry);
         if (DEBUG && window.console && console.debug) {
-          console.debug("[彼中心度診断]", eventName, payload);
+          console.debug("[振り回され度チェック]", eventName, payload);
         }
         if (GA_MEASUREMENT_ID) {
           gtag("event", eventName, payload);
@@ -507,11 +507,11 @@
       var BANDS = [
         { max: 30, key: "0_30", label: "自分軸が保てている",
           copy: "彼も自分の時間も大切にできています。\nこのバランスを育てていきましょう。" },
-        { max: 55, key: "31_55", label: "彼中心になりやすい",
+        { max: 55, key: "31_55", label: "振り回されやすい",
           copy: "返信や態度で気持ちが揺れやすい時期です。\n大切に思う気持ちの証拠でもあります。" },
-        { max: 80, key: "56_80", label: "かなり彼中心",
+        { max: 80, key: "56_80", label: "かなり振り回されている",
           copy: "気分や予定が、彼の反応に\n寄りやすくなっています。\n自分の時間も少しずつ取り戻しましょう。" },
-        { max: 100, key: "81_100", label: "彼中心で苦しくなりやすい",
+        { max: 100, key: "81_100", label: "振り回されて苦しくなりやすい",
           copy: "彼のことで頭がいっぱいになりやすい状態です。\n責めずに、気持ちから整えていきましょう。" }
       ];
 
