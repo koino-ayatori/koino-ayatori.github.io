@@ -92,13 +92,13 @@
         margin: 0 0 10px;
         text-wrap: balance;
       }
-      .intro-title {
+      .intro-title {  display: flex;  flex-wrap: nowrap;  white-space: nowrap; align-items: center;  justify-content: center;
         text-align: center;
-        font-size: clamp(2rem, 8.5vw, 2.7rem);
+        font-size: clamp(1.35rem, 6.8vw, 2.7rem);
         margin: 0 0 26px;
-        letter-spacing: 0.04em;
+        letter-spacing: 0.02em;
       }
-      .intro-title .free {
+      .intro-title .free { flex: none;
         display: inline-block;
         vertical-align: 0.55em;
         font-family: "Zen Kaku Gothic New", sans-serif;
